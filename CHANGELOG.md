@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.1](https://github.com/OneLiteFeatherNET/Xerus/compare/v1.13.0...v1.13.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:mycelium-bom to v1.9.1 ([#120](https://github.com/OneLiteFeatherNET/Xerus/issues/120)) ([44722bb](https://github.com/OneLiteFeatherNET/Xerus/commit/44722bb2786af234a2705bec0b19542779aa7500))
+
 ## [1.13.0](https://github.com/OneLiteFeatherNET/Xerus/compare/v1.12.5...v1.13.0) (2026-12-07)
 
 

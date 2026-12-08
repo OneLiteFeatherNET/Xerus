@@ -6,7 +6,7 @@ plugins {
 }
 
 group = "net.theevilreaper"
-version = "1.13.0" // x-release-please-version
+version = "1.13.1" // x-release-please-version
 
 java {
     toolchain {
