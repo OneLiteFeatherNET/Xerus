@@ -3,26 +3,5 @@
   "extends": [
     "github>OneLiteFeatherNET/renovate:default(OneLiteFeatherNET/aves-maintainers)",
     "github>OneLiteFeatherNET/renovate:minestom"
-  ],
-  "customManagers": [
-    {
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/README.md/"
-      ],
-      "matchStrings": [
-        "implementation\\(\"net\\.theevilreaper:xerus:(?<currentValue>.*?)\""
-      ],
-      "datasourceTemplate": "maven",
-      "depNameTemplate": "net.theevilreaper:xerus"
-    }
-  ],
-  "packageRules": [
-    {
-      "matchPackageNames": ["net.theevilreaper:xerus"],
-      "registryUrls": [
-        "https://repo.onelitefeather.dev/onelitefeather"
-      ]
-    }
   ]
 }
