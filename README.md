@@ -31,11 +31,13 @@ context. Failing to do so may result in unexpected behavior or unintended side e
 To use **Xerus**, you must first have [**Minestom**](https://github.com/Minestom/Minestom) set up in your project.  
 Once that's done, add the following dependency to your `build.gradle.kts` file:
 
+<!-- x-release-please-start-version -->
 ```kotlin
 dependencies {
     implementation("net.theevilreaper:xerus:1.13.1")
 }
 ```
+<!-- x-release-please-end -->
 
 Other releases can be found on the [Release Page](https://github.com/OneLiteFeatherNET/Xerus/releases)
 
