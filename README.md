@@ -34,7 +34,7 @@ Once that's done, add the following dependency to your `build.gradle.kts` file:
 <!-- x-release-please-start-version -->
 ```kotlin
 dependencies {
-    implementation("net.theevilreaper:xerus:1.13.1")
+    implementation("net.theevilreaper:xerus:1.14.0")
 }
 ```
 <!-- x-release-please-end -->
